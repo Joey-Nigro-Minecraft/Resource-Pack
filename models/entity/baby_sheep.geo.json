@@ -4,8 +4,8 @@
 		{
 			"description": {
 				"identifier": "geometry.sheep.baby",
-				"texture_width": 32,
-				"texture_height": 32,
+				"texture_width": 64,
+				"texture_height": 64,
 				"visible_bounds_width": 2,
 				"visible_bounds_height": 2.5,
 				"visible_bounds_offset": [0, 0.75, 0]
@@ -22,8 +22,8 @@
 					"cubes": [
 						{"origin": [-2.5, 8, -6], "size": [5, 5, 5], "uv": [0, 13]},
 						{"origin": [-1.5, 8, -6.5], "size": [3, 2, 1], "uv": [16, 27]},
-						{"origin": [-4.25, 10.5, -4.5], "size": [2, 2, 0], "uv": [16, 23]},
-						{"origin": [2.25, 10.5, -4.5], "size": [2, 2, 0], "uv": [16, 23], "mirror": true}
+						{"origin": [-4.25, 10.5, -4.5], "size": [2, 2, 1], "uv": [24, 27]},
+						{"origin": [2.25, 10.5, -4.5], "size": [2, 2, 1], "uv": [28, 13]}
 					]
 				},
 				{
